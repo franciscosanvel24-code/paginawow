@@ -902,3 +902,12 @@ footer .footer-column a:hover{color:var(--yellow)}
 .contact-form label:not(.consent){font-size:clamp(16px,min(1.25vw,2.4vh),19px)!important;font-weight:700;letter-spacing:.01em;color:var(--white);gap:8px}
 .contact-form label:not(.consent)::first-line{color:var(--white)}
 @media(max-width:900px){.contact-form label:not(.consent){font-size:17px!important}}
+/* Formulario: que los textos guía quepan completos dentro de cada casilla en todos los tamaños */
+@media(min-width:901px){.diagnostic{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)!important}}
+@media(min-width:901px) and (max-width:1179px){
+  .contact-form{grid-template-columns:1fr!important}
+  .contact-form label:not(.consent){font-size:16px!important;gap:5px}
+}
+.contact-form input,.contact-form textarea{text-overflow:ellipsis}
+@media(max-width:1280px){.contact-form input,.contact-form textarea{padding-left:13px!important;padding-right:13px!important}}
+@media(min-width:901px) and (max-width:1179px){.contact-form{gap:10px!important}.contact-form textarea{min-height:72px!important}.contact-form input{padding-top:10px!important;padding-bottom:10px!important}}
