@@ -371,3 +371,20 @@ document.querySelectorAll('.social-link[data-url]').forEach((link) => {
   window.addEventListener('resize', pick);
   pick();
 })();
+
+/* Correo de contacto: al hacer clic se copia el texto del correo y aparece un aviso "¡Correo copiado!".
+   Si el navegador no permite copiar, se abre el correo (mailto) como respaldo. */
+(function(){
+  document.querySelectorAll('[data-copiar]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var texto = a.getAttribute('data-copiar');
+      if (!navigator.clipboard || !window.isSecureContext) return; // respaldo: mailto
+      e.preventDefault();
+      navigator.clipboard.writeText(texto).then(function(){
+        a.classList.add('is-copiado');
+        clearTimeout(a._t);
+        a._t = setTimeout(function(){ a.classList.remove('is-copiado'); }, 1800);
+      }).catch(function(){ window.location.href = a.href; });
+    });
+  });
+})();

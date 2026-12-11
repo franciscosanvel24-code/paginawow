@@ -894,3 +894,7 @@ footer .footer-column a:hover{color:var(--yellow)}
 .contact-form label.consent input[type="checkbox"]:focus{outline:none;box-shadow:none!important}
 .contact-form label.consent input[type="checkbox"]:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 .contact-form label.consent{-webkit-tap-highlight-color:transparent;user-select:none;cursor:pointer}
+/* Correo copiable: aviso flotante "¡Correo copiado!" al hacer clic */
+[data-copiar]{position:relative;cursor:copy}
+[data-copiar]::after{content:"¡Correo copiado!";position:absolute;left:50%;bottom:calc(100% + 8px);transform:translate(-50%,4px);background:var(--yellow);color:var(--navy);font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;text-decoration:none}
+[data-copiar].is-copiado::after{opacity:1;transform:translate(-50%,0)}
