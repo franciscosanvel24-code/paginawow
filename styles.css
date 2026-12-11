@@ -852,3 +852,8 @@ section[hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){.logo-backdrop,.logo-backdrop::before,.sello-iso{animation:none!important}}
 /* Celular: sin el anillo de frases, el sello puede crecer */
 @media(max-width:600px){.logo-backdrop{width:68vw}}
+/* Sello de portada más grande (figura e isotipo), ya sin el anillo de frases */
+.logo-backdrop{width:min(40vw,62vh,560px)}
+.sello-iso{width:60%}
+@media(max-width:1120px){.logo-backdrop{width:min(72vw,480px)}}
+@media(max-width:600px){.logo-backdrop{width:74vw}}
