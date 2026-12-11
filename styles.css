@@ -836,3 +836,15 @@ section[hidden]{display:none!important}
 .contact-form.is-sending button[type="submit"]{opacity:.6;cursor:progress}
 .form-note.is-ok{color:var(--navy);background:var(--yellow);padding:12px 16px;border-radius:14px;font-weight:700}
 .form-note.is-error{color:var(--navy);background:var(--cyan);padding:12px 16px;border-radius:14px;font-weight:700}
+/* Encabezado: logo sin placa blanca (texto blanco + isotipo cian) para leerse sobre el azul marino */
+.brand-plate{background:none!important;padding:0!important;border-radius:0!important;overflow:visible!important}
+.brand-plate img{width:clamp(96px,8vw,120px)}
+/* Portada: sello con solo el isotipo; zoom de ida y vuelta y luz amarilla que recorre la figura azul */
+.logo-backdrop{overflow:hidden}
+.sello-iso{position:relative;z-index:2;width:52%;height:auto;filter:drop-shadow(0 10px 24px rgba(8,13,84,.35));animation:selloZoom 4.8s ease-in-out infinite}
+.sello-luz{position:absolute;z-index:1;width:34%;aspect-ratio:1;border-radius:50%;background:var(--yellow);opacity:.8;filter:blur(26px);pointer-events:none;animation:selloLuz 9s ease-in-out infinite}
+@keyframes selloZoom{0%,100%{transform:scale(1) rotate(-4deg)}45%{transform:scale(1.14) rotate(3deg)}60%{transform:scale(1.1) rotate(2deg)}}
+@keyframes selloLuz{0%,100%{transform:translate(-38%,-30%)}25%{transform:translate(34%,-36%)}50%{transform:translate(40%,32%)}75%{transform:translate(-32%,38%)}}
+@media(prefers-reduced-motion:reduce){.sello-iso,.sello-luz{animation:none}}
+/* Celular: sin el anillo de frases, el sello puede crecer */
+@media(max-width:600px){.logo-backdrop{width:68vw}}
