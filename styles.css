@@ -839,14 +839,12 @@ section[hidden]{display:none!important}
 /* Encabezado: logo sin placa blanca (texto blanco + isotipo cian) para leerse sobre el azul marino */
 .brand-plate{background:none!important;padding:0!important;border-radius:0!important;overflow:visible!important}
 .brand-plate img{width:clamp(96px,8vw,120px)}
-/* Portada: sello con solo el isotipo. Fondo casi cuadrado que cambia con la paleta WOW y el isotipo (máscara) brinca, gira y cambia de color en contraste */
-.logo-backdrop{overflow:visible;border-radius:30% 34% 32% 36%/34% 30% 36% 32%;animation:selloForma 9s ease-in-out infinite,selloFondo 12s steps(1) infinite}
-.sello-iso{position:relative;z-index:2;display:block;width:56%;aspect-ratio:628/649;height:auto;color:var(--white);overflow:visible;filter:drop-shadow(0 12px 22px rgba(8,13,84,.35));animation:selloZoom 3s cubic-bezier(.5,-.4,.4,1.5) infinite,selloTinta 12s steps(1) infinite}
+/* Portada: sello con solo el isotipo. Fondo con su forma orgánica y brillo original, cambia lento (cada 6 s) con la paleta WOW y el isotipo (máscara) brinca, gira y cambia de color en contraste */
+.logo-backdrop{overflow:visible;background-image:radial-gradient(circle at 34% 28%,rgba(255,255,255,.28),rgba(255,255,255,0) 58%);box-shadow:inset 0 -30px 60px rgba(8,13,84,.25),0 0 70px rgba(24,125,250,.35);animation:morph 12s ease-in-out infinite,selloFondo 24s ease-in-out infinite}
+.sello-iso{position:relative;z-index:2;display:block;width:56%;aspect-ratio:628/649;height:auto;color:var(--white);overflow:visible;filter:drop-shadow(0 12px 22px rgba(8,13,84,.35));animation:selloZoom 3s cubic-bezier(.5,-.4,.4,1.5) infinite,selloTinta 24s ease-in-out infinite}
 @keyframes selloZoom{0%,100%{transform:scale(1) rotate(-6deg)}30%{transform:scale(1.32) rotate(10deg)}50%{transform:scale(.9) rotate(-14deg)}70%{transform:scale(1.15) rotate(4deg)}}
-@keyframes selloForma{0%,100%{border-radius:30% 34% 32% 36%/34% 30% 36% 32%;transform:rotate(-3deg)}50%{border-radius:36% 30% 36% 30%/30% 36% 30% 36%;transform:rotate(3deg)}}
-@keyframes selloFondo{0%{background:var(--blue)}25%{background:var(--yellow)}50%{background:var(--cyan)}75%{background:var(--blue)}}
-@keyframes selloTinta{0%{color:var(--white)}25%{color:var(--navy)}50%{color:var(--navy)}75%{color:var(--yellow)}}
-.logo-backdrop{transition:background .4s}
+@keyframes selloFondo{0%,21%{background-color:var(--blue)}25%,46%{background-color:var(--yellow)}50%,71%{background-color:var(--cyan)}75%,96%{background-color:var(--blue)}100%{background-color:var(--blue)}}
+@keyframes selloTinta{0%,21%{color:var(--white)}25%,71%{color:var(--navy)}75%,96%{color:var(--yellow)}100%{color:var(--white)}}
 @media(prefers-reduced-motion:reduce){.logo-backdrop,.sello-iso{animation:none}}
 /* Celular: sin el anillo de frases, el sello puede crecer */
 @media(max-width:600px){.logo-backdrop{width:68vw}}
