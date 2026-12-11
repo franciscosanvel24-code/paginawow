@@ -898,3 +898,7 @@ footer .footer-column a:hover{color:var(--yellow)}
 [data-copiar]{position:relative;cursor:copy}
 [data-copiar]::after{content:"¡Correo copiado!";position:absolute;left:50%;bottom:calc(100% + 8px);transform:translate(-50%,4px);background:var(--yellow);color:var(--navy);font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;text-decoration:none}
 [data-copiar].is-copiado::after{opacity:1;transform:translate(-50%,0)}
+/* Formulario: títulos de los campos más grandes y con más presencia */
+.contact-form label:not(.consent){font-size:clamp(16px,min(1.25vw,2.4vh),19px)!important;font-weight:700;letter-spacing:.01em;color:var(--white);gap:8px}
+.contact-form label:not(.consent)::first-line{color:var(--white)}
+@media(max-width:900px){.contact-form label:not(.consent){font-size:17px!important}}
