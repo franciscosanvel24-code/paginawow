@@ -868,3 +868,21 @@ section[hidden]{display:none!important}
 /* Pie: enlaces de redes con el mismo estilo que el menú */
 footer .footer-column a{color:#E6EAFF;text-decoration:none}
 footer .footer-column a:hover{color:var(--yellow)}
+/* Contacto: acomodo compacto para que la tarjeta y el formulario quepan completos en una pantalla */
+.bounce-iso{opacity:.14!important}
+.contacto-correo a{white-space:nowrap}
+@media(min-width:901px){
+  .diagnostic{align-items:stretch;gap:clamp(24px,3.5vw,56px)}
+  .bounce-box{min-height:0!important;padding:clamp(26px,3.4vw,48px)!important}
+  .bounce-copy{display:flex;flex-direction:column;height:100%;width:100%}
+  .bounce-copy>.eyebrow{padding:0 0 clamp(14px,2.6vh,26px)!important}
+  .bounce-copy h2{font-size:clamp(32px,min(3.7vw,6.4vh),62px)!important;line-height:1.02}
+  .bounce-copy>p:not(.eyebrow):not(.gtw-big){font-size:clamp(16px,min(1.3vw,2.3vh),19px);margin-top:clamp(12px,2.2vh,22px)}
+  .bounce-copy .gtw-big{margin-top:auto;padding-top:clamp(16px,3vh,32px);font-size:clamp(26px,min(2.8vw,5vh),42px)}
+  .contact-form{grid-template-columns:1fr 1fr;gap:clamp(10px,1.8vh,16px) 16px;padding:clamp(22px,2.8vw,36px)!important;align-content:center}
+  .contact-form label{gap:6px;font-size:15px}
+  .contact-form label:has(textarea),.contact-form .consent,.contact-form .button,.contact-form .form-note{grid-column:1/-1}
+  .contact-form input,.contact-form textarea{padding:clamp(10px,1.6vh,14px) 15px;font-size:16px}
+  .contact-form textarea{min-height:clamp(70px,12vh,110px)}
+  .contact-form .form-note:empty{display:none}
+}
