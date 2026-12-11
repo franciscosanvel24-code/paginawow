@@ -865,3 +865,6 @@ section[hidden]{display:none!important}
 .contacto-correo a:hover{color:var(--cyan)}
 .footer-correo{display:inline-block;margin-top:14px;color:var(--white);font-weight:700;font-size:16px;text-decoration:none;border-bottom:2px solid var(--cyan);padding-bottom:2px}
 .footer-correo:hover{color:var(--cyan)}
+/* Pie: enlaces de redes con el mismo estilo que el menú */
+footer .footer-column a{color:#E6EAFF;text-decoration:none}
+footer .footer-column a:hover{color:var(--yellow)}
