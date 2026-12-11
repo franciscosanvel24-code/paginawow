@@ -857,3 +857,5 @@ section[hidden]{display:none!important}
 .sello-iso{width:60%}
 @media(max-width:1120px){.logo-backdrop{width:min(72vw,480px)}}
 @media(max-width:600px){.logo-backdrop{width:74vw}}
+/* Co-Founders 901–1180 px (iPad horizontal, laptops chicas): la foto ocupa todo el ancho de la tarjeta, sin hueco blanco a la derecha */
+@media(min-width:901px){.founder-frame{aspect-ratio:auto!important;width:100%}}
