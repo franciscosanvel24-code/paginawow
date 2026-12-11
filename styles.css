@@ -845,12 +845,10 @@ section[hidden]{display:none!important}
 .logo-backdrop::before{content:"";position:absolute;inset:0;z-index:0;border-radius:46% 54% 44% 56%/52% 44% 56% 48%;background-color:var(--blue);background-image:radial-gradient(circle at 34% 28%,rgba(255,255,255,.28),rgba(255,255,255,0) 58%);box-shadow:inset 0 -30px 60px rgba(8,13,84,.25),0 0 70px rgba(24,125,250,.35);animation:reguilete 24s linear infinite,respira 8s ease-in-out infinite,selloFondo 24s ease-in-out infinite}
 @keyframes reguilete{to{rotate:360deg}}
 @keyframes respira{0%,100%{border-radius:46% 54% 44% 56%/52% 44% 56% 48%;scale:.96}50%{border-radius:34% 38% 33% 37%/37% 33% 38% 34%;scale:1.03}}
-.sello-iso{position:relative;z-index:2;display:block;width:56%;aspect-ratio:628/649;height:auto;color:var(--white);stroke:var(--navy);overflow:visible;shape-rendering:geometricPrecision;animation:selloFlota 6s ease-in-out infinite,selloTinta 24s ease-in-out infinite}
-/* Contorno nítido del isotipo: trazo de la paleta por debajo del relleno (solo se ve la mitad exterior), redondea y limpia los bordes */
-.sello-iso path{stroke-width:7px;vector-effect:non-scaling-stroke;paint-order:stroke fill;stroke-linejoin:round;stroke-linecap:round}
+.sello-iso{position:relative;z-index:2;display:block;width:56%;aspect-ratio:628/649;height:auto;color:var(--white);overflow:visible;shape-rendering:geometricPrecision;animation:selloFlota 6s ease-in-out infinite,selloTinta 24s ease-in-out infinite}
 @keyframes selloFlota{0%,100%{transform:translateY(0) rotate(-4deg)}25%{transform:translateY(-10px) rotate(0deg)}50%{transform:translateY(-4px) rotate(4deg)}75%{transform:translateY(6px) rotate(0deg)}}
 @keyframes selloFondo{0%,22.5%{background-color:var(--blue)}25%,47.5%{background-color:var(--yellow)}50%,72.5%{background-color:var(--cyan)}75%,100%{background-color:var(--blue)}}
-@keyframes selloTinta{0%,22.5%{color:var(--white);stroke:var(--navy)}25%,72.5%{color:var(--navy);stroke:var(--white)}75%,97.5%{color:var(--yellow);stroke:var(--navy)}100%{color:var(--white);stroke:var(--navy)}}
+@keyframes selloTinta{0%,22.5%{color:var(--white)}25%,72.5%{color:var(--navy)}75%,97.5%{color:var(--yellow)}100%{color:var(--white)}}
 @media(prefers-reduced-motion:reduce){.logo-backdrop,.logo-backdrop::before,.sello-iso{animation:none!important}}
 /* Celular: sin el anillo de frases, el sello puede crecer */
 @media(max-width:600px){.logo-backdrop{width:68vw}}
