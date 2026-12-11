@@ -886,3 +886,11 @@ footer .footer-column a:hover{color:var(--yellow)}
   .contact-form textarea{min-height:clamp(70px,12vh,110px)}
   .contact-form .form-note:empty{display:none}
 }
+/* Casilla de autorización: diseño propio, sin el recuadro de "texto seleccionado" al marcarla */
+.contact-form label.consent input[type="checkbox"]{-webkit-appearance:none;appearance:none;width:22px;height:22px;flex:none;margin:1px 0 0;padding:0;border:2px solid rgba(255,255,255,.75)!important;border-radius:6px;background:transparent!important;box-shadow:none!important;cursor:pointer;display:grid;place-items:center;transition:background .15s,border-color .15s}
+.contact-form label.consent input[type="checkbox"]::after{content:"";width:6px;height:11px;border:solid var(--navy);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px);opacity:0}
+.contact-form label.consent input[type="checkbox"]:checked{background:var(--yellow)!important;border-color:var(--yellow)!important}
+.contact-form label.consent input[type="checkbox"]:checked::after{opacity:1}
+.contact-form label.consent input[type="checkbox"]:focus{outline:none;box-shadow:none!important}
+.contact-form label.consent input[type="checkbox"]:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.contact-form label.consent{-webkit-tap-highlight-color:transparent;user-select:none;cursor:pointer}
