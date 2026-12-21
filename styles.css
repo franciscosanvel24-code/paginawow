@@ -911,3 +911,9 @@ footer .footer-column a:hover{color:var(--yellow)}
 .contact-form input,.contact-form textarea{text-overflow:ellipsis}
 @media(max-width:1280px){.contact-form input,.contact-form textarea{padding-left:13px!important;padding-right:13px!important}}
 @media(min-width:901px) and (max-width:1179px){.contact-form{gap:10px!important}.contact-form textarea{min-height:72px!important}.contact-form input{padding-top:10px!important;padding-bottom:10px!important}}
+
+/* Correo de contacto: ahora abre la app de correo y además copia el correo de respaldo; el aviso lo dice */
+[data-copiar]::after{content:"¡Correo copiado! Abriendo tu correo…"}
+/* En el pie el correo queda pegado a la izquierda: el aviso se alinea a la izquierda para no salirse de la pantalla */
+.footer-correo[data-copiar]::after{left:0;transform:translate(0,4px)}
+.footer-correo[data-copiar].is-copiado::after{transform:translate(0,0)}

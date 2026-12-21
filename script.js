@@ -372,19 +372,20 @@ document.querySelectorAll('.social-link[data-url]').forEach((link) => {
   pick();
 })();
 
-/* Correo de contacto: al hacer clic se copia el texto del correo y aparece un aviso "¡Correo copiado!".
-   Si el navegador no permite copiar, se abre el correo (mailto) como respaldo. */
+/* Correo de contacto: al hacer clic se abre la app de correo del visitante (mailto con asunto prellenado).
+   Como respaldo (computadoras sin app de correo configurada), también se copia el correo
+   y aparece el aviso "¡Correo copiado! Abriendo tu correo…". */
 (function(){
   document.querySelectorAll('[data-copiar]').forEach(function(a){
-    a.addEventListener('click', function(e){
+    a.addEventListener('click', function(){
       var texto = a.getAttribute('data-copiar');
-      if (!navigator.clipboard || !window.isSecureContext) return; // respaldo: mailto
-      e.preventDefault();
+      if (!navigator.clipboard || !window.isSecureContext) return; // solo mailto
       navigator.clipboard.writeText(texto).then(function(){
         a.classList.add('is-copiado');
         clearTimeout(a._t);
-        a._t = setTimeout(function(){ a.classList.remove('is-copiado'); }, 1800);
-      }).catch(function(){ window.location.href = a.href; });
+        a._t = setTimeout(function(){ a.classList.remove('is-copiado'); }, 2600);
+      }).catch(function(){});
+      // No se bloquea el clic: el navegador sigue el enlace mailto y abre la app de correo.
     });
   });
 })();
