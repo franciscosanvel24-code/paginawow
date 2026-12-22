@@ -1,0 +1,25 @@
+# WOW Marketing
+
+> Agencia de marca personal en México para profesionistas expertos. Convierte sus conocimientos, trayectoria e ideas en una presencia digital estratégica.
+
+## Servicios
+- Asesoría personalizada 1:1: Te conocemos, entendemos tu trayectoria, tus objetivos y aquello que te hace diferente.
+- Estrategia de marca personal: Definimos tu posicionamiento, mensaje y estrategia para construir una marca auténtica que conecte con las personas correctas.
+- Creación de contenido: Transformamos tus conocimientos e ideas en contenido creativo que atrae, genera confianza y fortalece tu autoridad profesional.
+- Gestión de contenido: Planificamos, publicamos y optimizamos tu comunicación digital para mantener una presencia constante y orientada a resultados.
+
+## Para quién
+Profesionistas con experiencia que no saben cómo mostrar lo que saben o que dependen de recomendaciones para conseguir clientes.
+
+## Equipo
+- Francisco Santoyo, Co-Founder
+- Humberto Sánchez, Co-Founder
+
+## Contacto
+- Correo: contacto@gotowow.mx
+- Formulario: https://gotowow.mx/#contacto
+- Instagram: https://www.instagram.com/gotowow.mx/
+
+## Páginas
+- [Inicio](https://gotowow.mx/)
+- [Servicios](https://gotowow.mx/#servicios)

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://franciscosanvel24-code.github.io/paginawow/sitemap.xml
+Sitemap: https://gotowow.mx/sitemap.xml
