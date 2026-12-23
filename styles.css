@@ -932,3 +932,18 @@ body.pagina-articulo{background:var(--white);color:var(--navy)}
 .pagina-articulo .article-content li::marker{color:var(--blue);font-weight:700}
 .pagina-articulo .article-page>.blog-all{display:inline-block;margin-top:30px;color:var(--blue);font-weight:700}
 .pagina-articulo footer{background:var(--navy)!important;color:var(--white);min-height:0;padding-block:60px}
+
+/* Artículos del blog: respuesta rápida, índice, ejemplos y tabla */
+.pagina-articulo .article-content [id]{scroll-margin-top:110px}
+.pagina-articulo .respuesta-rapida{margin:30px 0;padding:26px 28px;border-radius:22px;background:var(--navy);color:var(--white)}
+.pagina-articulo .respuesta-rapida p:first-child{color:var(--yellow);margin-bottom:8px}
+.pagina-articulo .respuesta-rapida p:last-child{margin:0}
+.pagina-articulo .article-content nav.indice{display:block;position:static;margin:30px 0;padding:24px 28px;border:2px solid var(--cyan);border-radius:22px;background:none}
+.pagina-articulo .indice p{margin-bottom:10px}
+.pagina-articulo .indice ol{margin:0}
+.pagina-articulo .indice li{margin-bottom:6px}
+.pagina-articulo .ejemplo{padding-left:18px;border-left:4px solid var(--yellow)}
+.pagina-articulo .tabla{overflow-x:auto;margin:0 0 26px}
+.pagina-articulo table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.4}
+.pagina-articulo th{background:var(--navy);color:var(--white);text-align:left;padding:12px 14px}
+.pagina-articulo td{padding:12px 14px;border-bottom:1px solid rgba(8,13,84,.15)}
