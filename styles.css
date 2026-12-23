@@ -917,3 +917,18 @@ footer .footer-column a:hover{color:var(--yellow)}
 /* En el pie el correo queda pegado a la izquierda: el aviso se alinea a la izquierda para no salirse de la pantalla */
 .footer-correo[data-copiar]::after{left:0;transform:translate(0,4px)}
 .footer-correo[data-copiar].is-copiado::after{transform:translate(0,0)}
+
+/* Artículos del blog: fondo blanco y texto marino para leer cómodo, firma con foto del socio */
+body.pagina-articulo{background:var(--white);color:var(--navy)}
+.pagina-articulo .article-page h1,.pagina-articulo .article-content h2,.pagina-articulo .article-content h3{color:var(--navy)}
+.pagina-articulo .article-page h1{letter-spacing:-.03em}
+.pagina-articulo .article-excerpt,.pagina-articulo .article-meta{color:var(--navy);opacity:.75}
+.pagina-articulo .article-meta{display:flex;align-items:center;gap:14px;opacity:1;line-height:1.45;padding-bottom:26px;border-bottom:2px solid var(--cyan)}
+.pagina-articulo .article-page header img.autor-foto{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 15%;margin:0;flex:none}
+.pagina-articulo .article-content h2{line-height:1.12;margin-top:56px}
+.pagina-articulo .article-content h3{font-size:22px;line-height:1.25;margin:32px 0 10px}
+.pagina-articulo .article-content ul,.pagina-articulo .article-content ol{margin:0 0 22px;padding-left:1.3em}
+.pagina-articulo .article-content li{margin-bottom:10px}
+.pagina-articulo .article-content li::marker{color:var(--blue);font-weight:700}
+.pagina-articulo .article-page>.blog-all{display:inline-block;margin-top:30px;color:var(--blue);font-weight:700}
+.pagina-articulo footer{background:var(--navy);color:var(--white);min-height:0;padding-block:60px}
