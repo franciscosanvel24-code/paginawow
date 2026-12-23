@@ -947,3 +947,15 @@ body.pagina-articulo{background:var(--white);color:var(--navy)}
 .pagina-articulo table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.4}
 .pagina-articulo th{background:var(--navy);color:var(--white);text-align:left;padding:12px 14px}
 .pagina-articulo td{padding:12px 14px;border-bottom:1px solid rgba(8,13,84,.15)}
+
+/* Página del blog: fondo blanco y neutro, texto marino, isotipo muy tenue y sin amarillo */
+body.pagina-blog{background:var(--white);color:var(--navy)}
+.pagina-blog .blog-page{background:var(--white)!important;color:var(--navy)}
+.pagina-blog .blog-page h1{color:var(--navy)}
+.pagina-blog .blog-page>p:not(.eyebrow){color:var(--navy);opacity:.75}
+.pagina-blog .blog-page>img{opacity:.1!important}
+.pagina-blog .blog-index-grid .blog-card{background:#F5F8FD;border:1px solid rgba(8,13,84,.1);box-shadow:none}
+.pagina-blog .blog-index-empty{color:var(--navy)}
+.pagina-blog .blog-page>.button{background:var(--navy)!important;color:var(--white)!important;border-color:var(--navy)!important;box-shadow:none!important}
+.pagina-blog .blog-page>.button *{color:var(--white)!important}
+.pagina-blog footer{background:var(--navy)!important;color:var(--white);min-height:0;padding-block:70px}
