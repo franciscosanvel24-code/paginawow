@@ -246,6 +246,7 @@ document.querySelectorAll('.social-link[data-url]').forEach((link) => {
    Cada apartado se centra en el espacio visible bajo el menú, según el tamaño de la pantalla.
    Si un apartado no cabe, se alinea arriba, se recorre normal y al terminar salta al siguiente. */
 (() => {
+  if (!document.getElementById('inicio')) return;            /* solo en la portada: el blog y sus artículos usan el scroll normal */
   const desktop = window.matchMedia('(pointer: fine) and (min-width: 901px)');
   if (reduceMotion) return;
   const sections = [...document.querySelectorAll('main > section, main > .zona-luces > section, footer')].filter((s) => !s.hidden);
