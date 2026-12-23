@@ -931,4 +931,4 @@ body.pagina-articulo{background:var(--white);color:var(--navy)}
 .pagina-articulo .article-content li{margin-bottom:10px}
 .pagina-articulo .article-content li::marker{color:var(--blue);font-weight:700}
 .pagina-articulo .article-page>.blog-all{display:inline-block;margin-top:30px;color:var(--blue);font-weight:700}
-.pagina-articulo footer{background:var(--navy);color:var(--white);min-height:0;padding-block:60px}
+.pagina-articulo footer{background:var(--navy)!important;color:var(--white);min-height:0;padding-block:60px}
