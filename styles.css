@@ -957,4 +957,4 @@ body.pagina-blog{background:var(--white);color:var(--navy)}
 .pagina-blog .blog-index-grid .blog-card{background:#F5F8FD;border:1px solid rgba(8,13,84,.1);box-shadow:none}
 .pagina-blog .blog-index-empty{color:var(--navy)}
 .pagina-blog footer{background:var(--navy)!important;color:var(--white);min-height:0;padding-block:70px}
-.pagina-blog .blog-page .eyebrow-pill{background:var(--yellow)}
+.pagina-blog .blog-page .eyebrow-pill{background:var(--yellow);color:var(--navy)!important}
