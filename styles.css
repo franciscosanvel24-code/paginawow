@@ -948,7 +948,7 @@ body.pagina-articulo{background:var(--white);color:var(--navy)}
 .pagina-articulo th{background:var(--navy);color:var(--white);text-align:left;padding:12px 14px}
 .pagina-articulo td{padding:12px 14px;border-bottom:1px solid rgba(8,13,84,.15)}
 
-/* Página del blog: fondo blanco y neutro, texto marino, isotipo muy tenue y sin amarillo */
+/* Página del blog: fondo blanco y neutro, texto marino, isotipo muy tenue; amarillo solo como acento en la etiqueta y el botón */
 body.pagina-blog{background:var(--white);color:var(--navy)}
 .pagina-blog .blog-page{background:var(--white)!important;color:var(--navy)}
 .pagina-blog .blog-page h1{color:var(--navy)}
@@ -956,6 +956,5 @@ body.pagina-blog{background:var(--white);color:var(--navy)}
 .pagina-blog .blog-page>img{opacity:.1!important}
 .pagina-blog .blog-index-grid .blog-card{background:#F5F8FD;border:1px solid rgba(8,13,84,.1);box-shadow:none}
 .pagina-blog .blog-index-empty{color:var(--navy)}
-.pagina-blog .blog-page>.button{background:var(--navy)!important;color:var(--white)!important;border-color:var(--navy)!important;box-shadow:none!important}
-.pagina-blog .blog-page>.button *{color:var(--white)!important}
 .pagina-blog footer{background:var(--navy)!important;color:var(--white);min-height:0;padding-block:70px}
+.pagina-blog .blog-page .eyebrow-pill{background:var(--yellow)}
