@@ -1011,3 +1011,8 @@ body.pagina-blog{background:var(--white);color:var(--navy)}
   .pagina-articulo .article-content .bv-cambios li{grid-template-columns:1fr;gap:8px}
   .pagina-articulo .bv-flecha{transform:rotate(90deg)}
 }
+
+/* Menú: la página donde estás se marca con un subrayado amarillo (hoy, "Blog" en el blog y en sus artículos) */
+.nav nav a[aria-current]{border-color:var(--yellow)}
+.nav.menu-active nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:8px}
+.nav.menu-active nav a[aria-current]:hover,.nav.menu-active nav a[aria-current]:focus-visible{text-decoration-color:currentColor}
