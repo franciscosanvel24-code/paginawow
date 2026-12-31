@@ -1062,3 +1062,83 @@ footer.pie.pie{--pie-lado:clamp(22px,3.4vw,64px);display:flex;flex-direction:col
 footer.pie.pie,footer.pie.pie[data-escena]{--pie-aire:clamp(36px,6vh,64px);gap:0;padding-bottom:0}
 .pie .pie-info{margin-bottom:0}
 .pie .pie-wow{margin-block:auto;padding-block:var(--pie-aire)}
+
+/* Pie de las páginas internas (blog y artículos): una sola versión, distinta a la de la portada. El contenido está en scripts/build-blog.mjs (pieInterno) */
+footer.pie-interno.pie-interno{display:grid;grid-template-columns:1.6fr 1fr 1.2fr .8fr;gap:44px 32px;align-items:start;min-height:0;padding:64px clamp(22px,5.7vw,110px) 32px;background:var(--navy)!important}
+.pie-interno .footer-logo{display:block}
+.pie-interno .footer-logo img{display:block}
+.pie-interno nav,.pie-interno .footer-column{gap:12px;justify-items:start}
+.pie-interno nav a,.pie-interno .footer-column a,.pie-interno .footer-column span{font-size:16px;line-height:1.4}
+.pie-interno a:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:2px}
+.pie-interno-cierre{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.pie-interno-cierre p{margin:0;max-width:none;font-size:14px;color:#C9D0FF}
+.pie-interno .footer-correo{margin:0}
+/* El aviso "¡Correo copiado!" se abre hacia la izquierda: aquí el correo está pegado a la orilla derecha */
+@media(min-width:901px){.pie-interno .footer-correo[data-copiar]::after{left:auto;right:0}}
+@media(max-width:900px){
+  footer.pie-interno.pie-interno{grid-template-columns:1fr 1fr;gap:32px 24px;padding-block:48px 28px}
+  .pie-interno .footer-brand{grid-column:1/-1}
+  .pie-interno nav{grid-row:span 2}
+  .pie-interno nav,.pie-interno .footer-column{gap:0}
+  .pie-interno nav a,.pie-interno .footer-column a,.pie-interno .footer-column span{padding:8px 0}
+  .pie-interno-cierre{flex-direction:column-reverse;align-items:flex-start}
+}
+/* Pie interno: medidas y acomodo que Santiago definió en el artifact "Editor pie interno" (31/12/2026) */
+footer.pie-interno.pie-interno{background:#080D54!important;grid-template-columns:1.6fr minmax(max-content,1fr) minmax(max-content,1.2fr) minmax(max-content,0.8fr);gap:44px 32px;padding:64px clamp(22px,5.69vw,110px) 32px}
+footer.pie-interno.pie-interno .footer-brand{align-items:center}
+footer.pie-interno.pie-interno .footer-logo img{width:clamp(170px,20.36vw,280px)}
+footer.pie-interno.pie-interno .go-to-wow{color:#FFDA33}
+footer.pie-interno.pie-interno h2{color:#34DAFF}
+footer.pie-interno.pie-interno nav a,footer.pie-interno.pie-interno .footer-column a,footer.pie-interno.pie-interno .footer-column span{color:#E6EAFF}
+footer.pie-interno.pie-interno nav a:hover,footer.pie-interno.pie-interno .footer-column a:hover{color:#FFDA33}
+footer.pie-interno.pie-interno .footer-correo{color:#FFFFFF;border-color:#34DAFF}
+footer.pie-interno.pie-interno .footer-brand .footer-correo{margin-top:18px}
+footer.pie-interno.pie-interno .pie-interno-cierre p{color:#C9D0FF}
+footer.pie-interno.pie-interno .pie-interno-cierre{width:0;min-width:100%}
+footer.pie-interno.pie-interno .pie-cols{display:contents}
+footer.pie-interno.pie-interno nav,footer.pie-interno.pie-interno .footer-column{gap:6px}
+footer.pie-interno.pie-interno .go-to-wow{font-size:35px}
+footer.pie-interno.pie-interno h2{font-size:19px}
+footer.pie-interno.pie-interno nav a,footer.pie-interno.pie-interno .footer-column a,footer.pie-interno.pie-interno .footer-column span{font-size:19px}
+footer.pie-interno.pie-interno .footer-correo{font-size:18px}
+footer.pie-interno.pie-interno .pie-interno-cierre p{font-size:14px}
+@media(min-width:901px){footer.pie-interno.pie-interno .go-to-wow{margin-top:34px;line-height:1.2;white-space:nowrap;font-size:min(35px,2.55vw)}}
+/* Laptop chica y tablet horizontal: lo grande se encoge para que quepan las cuatro columnas */
+@media(min-width:901px) and (max-width:1240px){footer.pie-interno.pie-interno{column-gap:2.58vw}
+footer.pie-interno.pie-interno h2{font-size:max(12px,1.53vw)}}
+@media(min-width:601px) and (max-width:900px){footer.pie-interno.pie-interno{grid-template-columns:minmax(0,1fr) minmax(max-content,.55fr) max-content;grid-template-rows:auto;gap:32px 40px;padding:52px 44px 28px}
+/* Tablet: logo grande, la primera columna a todo lo alto y las otras dos apiladas */
+footer.pie-interno.pie-interno .pie-cols{display:grid;grid-column:2/-1;grid-template-columns:subgrid;grid-template-rows:auto 1fr;row-gap:32px;align-self:start}
+footer.pie-interno.pie-interno .footer-brand{grid-column:1;grid-row:1;justify-self:stretch;width:auto;container-type:inline-size}
+footer.pie-interno.pie-interno .footer-logo img{width:280px;max-width:100%}
+footer.pie-interno.pie-interno .col-menu{grid-column:1;grid-row:1/span 2}
+footer.pie-interno.pie-interno .col-legal{grid-column:2;grid-row:1}
+footer.pie-interno.pie-interno .col-redes{grid-column:2;grid-row:2;align-self:end;margin-top:-32px}
+footer.pie-interno.pie-interno .pie-interno-cierre{flex-direction:row;align-items:center;width:0;min-width:100%}
+footer.pie-interno.pie-interno nav,footer.pie-interno.pie-interno .footer-column{gap:0}
+footer.pie-interno.pie-interno nav a,footer.pie-interno.pie-interno .footer-column a,footer.pie-interno.pie-interno .footer-column span{padding:4px 0}
+footer.pie-interno.pie-interno .go-to-wow{font-size:35px}
+footer.pie-interno.pie-interno h2{font-size:13px}
+footer.pie-interno.pie-interno nav a,footer.pie-interno.pie-interno .footer-column a,footer.pie-interno.pie-interno .footer-column span{font-size:16px}
+footer.pie-interno.pie-interno .footer-correo{font-size:16px}
+footer.pie-interno.pie-interno .pie-interno-cierre p{font-size:14px}
+/* GO TO WOW se encoge junto con el logo cuando la columna es angosta */
+footer.pie-interno.pie-interno .go-to-wow{margin-top:34px;line-height:1.2;white-space:nowrap;font-size:min(35px,12.50cqi)}}
+/* Celular: logo y GO TO WOW en un renglón; abajo la primera columna a todo lo alto y las otras dos apiladas */
+@media(max-width:600px){footer.pie-interno.pie-interno{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto 1fr;gap:32px 24px;padding:48px 22px 28px}
+footer.pie-interno.pie-interno .footer-brand{grid-column:1/-1;display:grid;grid-template-columns:minmax(auto,1fr) minmax(auto,1fr);gap:0 24px;align-items:center;justify-self:stretch;width:auto}
+footer.pie-interno.pie-interno .footer-logo img{width:min(160px,41.03vw)}
+footer.pie-interno.pie-interno .footer-brand .footer-correo{grid-column:1/-1;justify-self:start}
+footer.pie-interno.pie-interno .col-menu{grid-column:1;grid-row:2/span 2}
+footer.pie-interno.pie-interno .col-legal{grid-column:2;grid-row:2}
+footer.pie-interno.pie-interno .col-redes{grid-column:2;grid-row:3;align-self:end;margin-top:-32px}
+footer.pie-interno.pie-interno nav,footer.pie-interno.pie-interno .footer-column{gap:0;align-content:start}
+footer.pie-interno.pie-interno nav a,footer.pie-interno.pie-interno .footer-column a,footer.pie-interno.pie-interno .footer-column span{padding:4.5px 0}
+footer.pie-interno.pie-interno .go-to-wow{font-size:22px}
+footer.pie-interno.pie-interno h2{font-size:13px}
+footer.pie-interno.pie-interno nav a,footer.pie-interno.pie-interno .footer-column a,footer.pie-interno.pie-interno .footer-column span{font-size:16px}
+footer.pie-interno.pie-interno .footer-correo{font-size:16px}
+footer.pie-interno.pie-interno .pie-interno-cierre p{font-size:14px}
+footer.pie-interno.pie-interno nav a,footer.pie-interno.pie-interno .footer-column a,footer.pie-interno.pie-interno .footer-column span{font-size:min(16px,4.10vw);letter-spacing:-.022em}
+footer.pie-interno.pie-interno .go-to-wow{margin:0;white-space:nowrap;font-size:min(22px,5.64vw)}
+footer.pie-interno.pie-interno h2{letter-spacing:.8px;font-size:min(13px,3.33vw)}}
