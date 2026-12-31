@@ -1120,7 +1120,6 @@ footer.pie-interno.pie-interno{display:grid;grid-template-columns:1.6fr 1fr 1.2f
   .pagina-articulo .article-page{max-width:min(1240px,78vw);padding:150px 0 120px}
   .pagina-articulo .article-page h1{font-size:clamp(68px,5.6vw,98px);letter-spacing:-.035em}
   .pagina-articulo .article-excerpt{font-size:clamp(25px,2vw,32px);line-height:1.45;max-width:34em}
-  .pagina-articulo .articulo-categoria{font-size:14px}
   .pagina-articulo .article-meta{font-size:18px;gap:18px}
   .pagina-articulo .article-page header img.autor-foto{width:72px;height:72px}
   .pagina-articulo .article-content{font-size:clamp(21px,1.55vw,26px);line-height:1.65}
@@ -1136,3 +1135,8 @@ footer.pie-interno.pie-interno{display:grid;grid-template-columns:1.6fr 1fr 1.2f
   .pagina-articulo .article-content .bv-antes,.pagina-articulo .bv-senales li>span:last-child{font-size:19px}
   .pagina-articulo .bv-icono{width:64px;height:64px}
 }
+
+/* Categoría del artículo ("MARCA PERSONAL"): misma proporción con el título que en celular (un tercio) */
+.articulo-categoria{letter-spacing:.2em;line-height:1.2}
+@media(min-width:601px){.articulo-categoria{margin-top:36px;font-size:clamp(16px,2.16vw,22px)}}
+@media(min-width:1181px){.articulo-categoria{margin-top:44px;font-size:clamp(22px,1.83vw,32px)}}
