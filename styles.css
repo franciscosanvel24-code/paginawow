@@ -1016,3 +1016,42 @@ body.pagina-blog{background:var(--white);color:var(--navy)}
 .nav nav a[aria-current]{border-color:var(--yellow)}
 .nav.menu-active nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:8px}
 .nav.menu-active nav a[aria-current]:hover,.nav.menu-active nav a[aria-current]:focus-visible{text-decoration-color:currentColor}
+
+/* Pie de página: información arriba y GO TO / WOW en dos renglones centrados, con letras e isotipo a la misma altura.
+   Es el mismo en portada, blog y artículos. */
+footer.pie.pie{--pie-lado:clamp(22px,3.4vw,64px);display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:clamp(24px,4vh,56px);padding:clamp(24px,4vh,44px) var(--pie-lado) clamp(20px,3.4vh,40px);color:var(--white)}
+.pie p,.pie dl,.pie dd{margin:0;max-width:none}
+.pie a{color:var(--white);text-decoration:none;transition:color .2s}
+.pie a:hover{color:var(--yellow)}
+.pie a:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:2px}
+.pie-info{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,.8fr) minmax(0,1.45fr);gap:32px;align-items:start;margin-bottom:auto}
+.pie .footer-correo{margin:0;border:0;padding:0;font-size:clamp(24px,2.7vw,46px);font-weight:700;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.pie .pie-derechos{margin-top:clamp(18px,3vh,32px);font-size:14px;line-height:1.5;color:#C9D0FF}
+.pie .pie-legal{display:flex;flex-wrap:wrap;margin-top:10px;font-size:14px;color:#C9D0FF}
+.pie-legal span+span::before{content:"/";margin:0 8px;color:var(--cyan)}
+.pie nav{display:grid;gap:8px;justify-items:start;font-size:17px;font-weight:700;line-height:1.25}
+.pie nav a{color:var(--white)}
+.pie-datos{display:grid;gap:14px;font-size:16px;line-height:1.25}
+.pie-datos>div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:16px;align-items:start}
+.pie-datos dt{font-weight:700;color:var(--cyan)}
+.pie-datos dd{display:grid;gap:8px;justify-items:start}
+.pie-wow{display:block;width:100%;height:auto}
+@media(min-width:901px){
+  /* El rótulo toma el alto que deja libre la información, para que el pie completo quepa en una pantalla */
+  footer.pie[data-escena]{min-height:calc(100svh - 84px)}
+  .pie-wow{width:auto;max-width:100%;height:max(240px,calc(100svh - 84px - 265px));object-fit:contain;align-self:center}
+}
+@media(max-width:900px){
+  footer.pie.pie{gap:36px;padding-block:32px 28px}
+  .pie-info{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:36px 24px}
+  .pie-contacto{grid-column:1/-1}
+  .pie .footer-correo{font-size:clamp(26px,7.6vw,48px)}
+  .pie nav{gap:0}
+  .pie nav a,.pie-datos a{padding:6px 0}
+  .pie-datos dt{padding:6px 0}
+  .pie-datos dd{gap:0}
+}
+@media(max-width:560px){
+  .pie-datos{gap:12px}
+  .pie-datos>div{grid-template-columns:1fr;gap:0}
+}
