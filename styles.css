@@ -112,7 +112,6 @@ p{margin:0}
 
 /* Problema */
 .problem{background:var(--navy);color:var(--white)}
-.problem-mark{width:min(52vw,640px);right:-12%;top:12%;opacity:.1}
 .statement{max-width:1120px;margin-bottom:clamp(64px,7vw,96px);font-size:clamp(38px,5.2vw,76px);line-height:1}
 .statement span{color:var(--cyan);display:block}
 .statement strong{display:block;margin-top:.12em}
@@ -1142,3 +1141,16 @@ footer.pie-interno.pie-interno .pie-interno-cierre p{font-size:14px}
 footer.pie-interno.pie-interno nav a,footer.pie-interno.pie-interno .footer-column a,footer.pie-interno.pie-interno .footer-column span{font-size:min(16px,4.10vw);letter-spacing:-.022em}
 footer.pie-interno.pie-interno .go-to-wow{margin:0;white-space:nowrap;font-size:min(22px,5.64vw)}
 footer.pie-interno.pie-interno h2{letter-spacing:.8px;font-size:min(13px,3.33vw)}}
+
+/* Botones: misma construcción que las etiquetas, para que no se cuele el fondo entre el contorno y la sombra */
+.button{--linea:var(--navy);--relleno:var(--yellow);--alto:7px;position:relative;isolation:isolate;background:var(--linea)!important;box-shadow:none!important}
+.button-small{--alto:4px}
+.button-negativo{--linea:var(--yellow);--relleno:var(--navy)}
+.button::before,.button::after{content:"";position:absolute;border-radius:999px;pointer-events:none}
+.button::before{inset:2px;z-index:-1;background:var(--relleno)}
+.button::after{inset:0;z-index:-2;background:var(--linea);transform:translateY(var(--alto));transition:transform .2s}
+.button:hover{--alto:4px}
+
+/* Botones amarillos: amarillo completo y texto marino, sin contorno ni sombra de otro color */
+.button:not(.button-negativo){background:var(--yellow)!important}
+.button:not(.button-negativo)::before,.button:not(.button-negativo)::after{content:none}
