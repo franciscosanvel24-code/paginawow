@@ -1016,3 +1016,6 @@ body.pagina-blog{background:var(--white);color:var(--navy)}
 .nav nav a[aria-current]{border-color:var(--yellow)}
 .nav.menu-active nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:8px}
 .nav.menu-active nav a[aria-current]:hover,.nav.menu-active nav a[aria-current]:focus-visible{text-decoration-color:currentColor}
+
+/* Celular y iPad: al llegar a Blog desde el menú, la etiqueta queda libre del encabezado */
+@media(max-width:900px){#blog{padding-top:104px!important}}
