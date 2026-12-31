@@ -1017,7 +1017,7 @@ body.pagina-blog{background:var(--white);color:var(--navy)}
 .nav.menu-active nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:8px}
 .nav.menu-active nav a[aria-current]:hover,.nav.menu-active nav a[aria-current]:focus-visible{text-decoration-color:currentColor}
 
-/* Pie de página: información arriba y GO TO WOW a todo lo ancho, con letras e isotipo a la misma altura. Es el mismo en portada, blog y artículos.
+/* Pie de página: información arriba y GO TO WOW a todo lo ancho, con letras e isotipo a la misma altura. Solo se usa en la portada; las páginas internas usan .pie-interno.
    En celular GO TO y WOW van en dos renglones (assets/go-to-wow-pie-celular.svg). */
 footer.pie.pie{--pie-lado:clamp(22px,3.4vw,64px);display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:clamp(24px,4vh,56px);padding:clamp(24px,4vh,44px) var(--pie-lado) clamp(20px,3.4vh,40px);color:var(--white)}
 .pie p,.pie dl,.pie dd{margin:0;max-width:none}
@@ -1065,3 +1065,24 @@ footer.pie.pie,footer.pie.pie[data-escena]{--pie-aire:clamp(36px,6vh,64px);gap:0
 
 /* Celular y iPad: al llegar a Blog desde el menú, la etiqueta queda libre del encabezado */
 @media(max-width:900px){#blog{padding-top:104px!important}}
+
+/* Pie de las páginas internas (blog y artículos): una sola versión, distinta a la de la portada. El contenido está en scripts/build-blog.mjs (pieInterno) */
+footer.pie-interno.pie-interno{display:grid;grid-template-columns:1.6fr 1fr 1.2fr .8fr;gap:44px 32px;align-items:start;min-height:0;padding:64px clamp(22px,5.7vw,110px) 32px;background:var(--navy)!important}
+.pie-interno .footer-logo{display:block}
+.pie-interno .footer-logo img{display:block}
+.pie-interno nav,.pie-interno .footer-column{gap:12px;justify-items:start}
+.pie-interno nav a,.pie-interno .footer-column a,.pie-interno .footer-column span{font-size:16px;line-height:1.4}
+.pie-interno a:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:2px}
+.pie-interno-cierre{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.pie-interno-cierre p{margin:0;max-width:none;font-size:14px;color:#C9D0FF}
+.pie-interno .footer-correo{margin:0}
+/* El aviso "¡Correo copiado!" se abre hacia la izquierda: aquí el correo está pegado a la orilla derecha */
+@media(min-width:901px){.pie-interno .footer-correo[data-copiar]::after{left:auto;right:0}}
+@media(max-width:900px){
+  footer.pie-interno.pie-interno{grid-template-columns:1fr 1fr;gap:32px 24px;padding-block:48px 28px}
+  .pie-interno .footer-brand{grid-column:1/-1}
+  .pie-interno nav{grid-row:span 2}
+  .pie-interno nav,.pie-interno .footer-column{gap:0}
+  .pie-interno nav a,.pie-interno .footer-column a,.pie-interno .footer-column span{padding:8px 0}
+  .pie-interno-cierre{flex-direction:column-reverse;align-items:flex-start}
+}
