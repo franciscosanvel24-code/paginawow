@@ -382,6 +382,12 @@ document.querySelectorAll('.social-link[data-url]').forEach((link) => {
   if (!scenes.length) return;
   const set = (color) => { if (document.body.dataset.escenaColor !== color) document.body.dataset.escenaColor = color; };
   set(scenes[0].dataset.color);
+  /* Menú: subraya el apartado donde estás (en los que no están en el menú no se marca nada) */
+  const enlaces = document.getElementById('inicio') ? [...document.querySelectorAll('#nav-menu a[href^="#"]')] : [];
+  const marcar = (id) => enlaces.forEach((a) => {
+    if (id && a.getAttribute('href') === `#${id}`) a.setAttribute('aria-current', 'true');
+    else a.removeAttribute('aria-current');
+  });
   const pick = () => {
     const mid = window.innerHeight * 0.5;
     let best = scenes[0];
@@ -389,6 +395,7 @@ document.querySelectorAll('.social-link[data-url]').forEach((link) => {
     /* al final de la página la última escena (Cierre) no llega al centro: se activa al tocar fondo */
     if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) best = scenes[scenes.length - 1];
     set(best.dataset.color);
+    marcar(best.id);
   };
   window.addEventListener('scroll', pick, { passive: true });
   window.addEventListener('resize', pick);
