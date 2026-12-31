@@ -1019,3 +1019,14 @@ body.pagina-blog{background:var(--white);color:var(--navy)}
 
 /* Celular y iPad: al llegar a Blog desde el menú, la etiqueta queda libre del encabezado */
 @media(max-width:900px){#blog{padding-top:104px!important}}
+
+/* Blog y Going to WOW son lo mismo: una sola etiqueta "Blog | Going to WOW" en la portada, el blog y los artículos */
+.pill-nombre{padding-left:13px;border-left:2px solid var(--cyan)}
+.pagina-blog .pill-nombre{border-left-color:var(--navy)}
+.pagina-articulo a.eyebrow-pill{color:var(--navy);text-decoration:none}
+.pagina-articulo .article-page header .eyebrow-iso{border-radius:0;margin:0}
+.articulo-categoria{margin:30px 0 0;font-size:12px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--blue)}
+.articulo-volver{margin-top:36px}
+.pagina-articulo main{position:relative;overflow:hidden}
+.pagina-articulo .article-page{position:relative}
+@media(min-width:1181px){.pagina-articulo main::before{content:"";position:absolute;top:110px;right:-190px;width:480px;aspect-ratio:1;background:url(assets/wow-isotipo-cyan.svg) center/contain no-repeat;opacity:.12;transform:rotate(-12deg);pointer-events:none}}
