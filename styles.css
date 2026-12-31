@@ -976,3 +976,38 @@ body.pagina-blog{background:var(--white);color:var(--navy)}
 /* Cierre de la portada: GO TO WOW aparece una sola vez y a un tamaño más discreto */
 .cierre-hook{font-size:clamp(38px,min(5.6vw,9.5vh),88px)!important}
 .footer-correo{margin-top:20px}
+
+/* Artículos: bloques visuales en lugar de tablas (comparación, antes y después, señales). Texto real para buscadores; en celular pasan a una columna */
+.pagina-articulo .article-content .bv-comparacion{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0 30px}
+.pagina-articulo .article-content .bv-marca{position:relative;overflow:hidden;min-height:0;padding:28px 26px 10px;border-radius:24px;background:#EAF5FF;color:var(--navy)}
+.pagina-articulo .bv-marca h4{position:relative;margin:0 0 16px;font-size:25px;line-height:1.15;letter-spacing:-.02em}
+.pagina-articulo .bv-personal{background:var(--navy)!important;color:var(--white)!important}
+.pagina-articulo .bv-personal h4{color:var(--yellow)}
+.pagina-articulo .bv-personal:after{content:'';position:absolute;right:-80px;bottom:-70px;width:320px;height:340px;background:url(assets/wow-isotipo.svg) center/contain no-repeat;opacity:.22;transform:rotate(-12deg);pointer-events:none}
+.pagina-articulo .article-content .bv-marca ul,.pagina-articulo .article-content .bv-cambios,.pagina-articulo .article-content .bv-senales{list-style:none;margin:0;padding:0}
+.pagina-articulo .article-content .bv-marca li{position:relative;z-index:1;display:flex;align-items:center;gap:16px;min-height:112px;margin:0;padding:14px 0;border-top:1px solid rgba(8,13,84,.12)}
+.pagina-articulo .article-content .bv-personal li{border-top-color:rgba(255,255,255,.2)}
+.pagina-articulo .article-content [class^="bv-"] p{margin:0;line-height:1.25}
+.pagina-articulo .bv-marca p span,.pagina-articulo .bv-despues p span,.pagina-articulo .bv-antes span{display:block;margin-bottom:4px;font-size:14px;font-weight:400;color:#5B5F7D}
+.pagina-articulo .bv-personal p span{color:#B9C6EA}
+.pagina-articulo .bv-icono{display:flex;align-items:center;justify-content:center;flex:none;width:52px;height:52px;border-radius:15px;background:var(--white);color:#5B5F7D}
+.pagina-articulo .bv-personal li:nth-child(1) .bv-icono,.pagina-articulo .bv-cambios li:nth-child(1) .bv-icono,.pagina-articulo .bv-senales li:nth-child(1) .bv-icono{background:var(--blue);color:var(--white)}
+.pagina-articulo .bv-personal li:nth-child(2) .bv-icono,.pagina-articulo .bv-cambios li:nth-child(2) .bv-icono,.pagina-articulo .bv-senales li:nth-child(2) .bv-icono{background:var(--cyan);color:var(--navy)}
+.pagina-articulo .bv-personal li:nth-child(3) .bv-icono,.pagina-articulo .bv-cambios li:nth-child(3) .bv-icono,.pagina-articulo .bv-senales li:nth-child(3) .bv-icono{background:var(--yellow);color:var(--navy)}
+.pagina-articulo .bv-cambios li:nth-child(4) .bv-icono,.pagina-articulo .bv-senales li:nth-child(4) .bv-icono{background:var(--navy);color:var(--white)}
+.pagina-articulo .article-content .bv-cambios{display:grid;gap:14px;margin:26px 0 30px}
+.pagina-articulo .article-content .bv-cambios li{display:grid;grid-template-columns:minmax(0,4fr) 28px minmax(0,7fr);align-items:stretch;gap:14px;margin:0}
+.pagina-articulo .article-content .bv-antes{display:flex;flex-direction:column;justify-content:center;padding:18px 20px;border:1.5px solid #CFDDEC;border-radius:20px;font-size:16px;color:#5B5F7D}
+.pagina-articulo .bv-flecha{display:flex;align-items:center;justify-content:center;color:var(--blue)}
+.pagina-articulo .bv-despues{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:20px;background:#EAF5FF}
+.pagina-articulo .article-content .bv-senales{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 30px}
+.pagina-articulo .article-content .bv-senales li{display:flex;flex-direction:column;margin:0;padding:24px;border-radius:22px;background:#EAF5FF;line-height:1.35}
+.pagina-articulo .bv-senales strong{margin:18px 0 6px;font-size:22px;line-height:1.15;letter-spacing:-.02em}
+.pagina-articulo .bv-senales li>span:last-child{font-size:16px;color:#5B5F7D}
+@media (max-width:640px){
+  .pagina-articulo .article-content .bv-comparacion,.pagina-articulo .article-content .bv-senales{grid-template-columns:1fr}
+  .pagina-articulo .article-content .bv-marca li{min-height:0}
+  .pagina-articulo .article-content .bv-cambios{gap:26px}
+  .pagina-articulo .article-content .bv-cambios li{grid-template-columns:1fr;gap:8px}
+  .pagina-articulo .bv-flecha{transform:rotate(90deg)}
+}
