@@ -112,7 +112,6 @@ p{margin:0}
 
 /* Problema */
 .problem{background:var(--navy);color:var(--white)}
-.problem-mark{width:min(52vw,640px);right:-12%;top:12%;opacity:.1}
 .statement{max-width:1120px;margin-bottom:clamp(64px,7vw,96px);font-size:clamp(38px,5.2vw,76px);line-height:1}
 .statement span{color:var(--cyan);display:block}
 .statement strong{display:block;margin-top:.12em}
@@ -1199,14 +1198,6 @@ footer.pie-interno.pie-interno h2{letter-spacing:.8px;font-size:min(13px,3.33vw)
 .articulo-categoria{letter-spacing:.2em;line-height:1.2}
 @media(min-width:601px){.articulo-categoria{margin-top:36px;font-size:clamp(16px,2.16vw,22px)}}
 @media(min-width:1181px){.articulo-categoria{margin-top:44px;font-size:clamp(22px,1.83vw,32px)}}
-
-/* El reto: el isotipo del fondo cambia de color cada 6 s con la paleta WOW (azul, amarillo, cian, blanco), con transición suave. El azul marino se omite: es el color del fondo.
-   Va con color intenso, a la derecha del título: muy tenue, el amarillo sobre marino se ve café. Tiempo: --reto-ciclo = segundos por color x 4 */
-.problem-mark{--reto-ciclo:24s;height:auto;aspect-ratio:3068/3253;width:min(34vw,640px);right:-10%;top:10%;opacity:.85;-webkit-mask-image:none;mask-image:none;color:var(--blue);animation:retoColor var(--reto-ciclo) ease-in-out infinite}
-@keyframes retoColor{0%,20%{color:var(--blue)}25%,45%{color:var(--yellow)}50%,70%{color:var(--cyan)}75%,95%{color:var(--white)}100%{color:var(--blue)}}
-/* Celular y tablet: más chico y completo, en la esquina junto a la etiqueta, para no quedar detrás del título */
-@media(max-width:1280px),(max-height:760px){.problem-mark{width:clamp(84px,11vw,104px);right:6%;top:clamp(44px,6vw,60px)}}
-@media(prefers-reduced-motion:reduce){.problem-mark{animation:none}}
 
 /* Etiquetas: contorno y sombra de una sola pieza. Antes eran dos sombras que solo se tocaban por el borde y se colaba un hilo blanco.
    Capas, de atrás a delante: sombra (::after), contorno (fondo de la etiqueta) y relleno (::before). Colores: --linea y --relleno; grosor de la sombra: --alto */
