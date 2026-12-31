@@ -1119,3 +1119,14 @@ footer.pie.pie,footer.pie.pie[data-escena]{--pie-aire:clamp(36px,6vh,64px);gap:0
 .articulo-categoria{letter-spacing:.2em;line-height:1.2}
 @media(min-width:601px){.articulo-categoria{margin-top:36px;font-size:clamp(16px,2.16vw,22px)}}
 @media(min-width:1181px){.articulo-categoria{margin-top:44px;font-size:clamp(22px,1.83vw,32px)}}
+
+/* Etiquetas: contorno y sombra de una sola pieza. Antes eran dos sombras que solo se tocaban por el borde y se colaba un hilo blanco.
+   Capas, de atrás a delante: sombra (::after), contorno (fondo de la etiqueta) y relleno (::before). Colores: --linea y --relleno; grosor de la sombra: --alto */
+.eyebrow-pill{--linea:var(--blue);--relleno:var(--white);--alto:4px;position:relative;isolation:isolate;background:var(--linea)!important;box-shadow:none!important}
+.eyebrow-pill::before,.eyebrow-pill::after{content:"";position:absolute;border-radius:999px;pointer-events:none}
+.eyebrow-pill::before{inset:2px;z-index:-1;background:var(--relleno)}
+.eyebrow-pill::after{inset:0;z-index:-2;background:var(--linea);transform:translateY(var(--alto))}
+.eyebrow-pill.tono-cyan{--linea:var(--cyan)}
+.eyebrow-pill.tono-navy,.method .eyebrow-pill,.services .eyebrow-pill.tono-blue{--linea:var(--navy)}
+.eyebrow-pill.tono-amarillo{--linea:var(--yellow);--relleno:var(--navy)}
+.pagina-blog .blog-page .eyebrow-pill{--relleno:var(--yellow)}
