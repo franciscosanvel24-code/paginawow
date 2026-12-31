@@ -1149,12 +1149,6 @@ footer.pie-interno.pie-interno{display:grid;grid-template-columns:1.6fr 1fr 1.2f
 @media(max-width:1280px),(max-height:760px){.problem-mark{width:clamp(84px,11vw,104px);right:6%;top:clamp(44px,6vw,60px)}}
 @media(prefers-reduced-motion:reduce){.problem-mark{animation:none}}
 
-/* Botones: todos llevan contorno y sombra sólida visibles (como la píldora "Servicios").
-   Sobre fondo claro son marino; sobre fondo azul, blancos, porque el marino se perdía con el fondo. */
-.button:not(.button-negativo){--linea:var(--navy);box-shadow:inset 0 0 0 2px var(--linea),0 7px 0 var(--linea)}
-.button:not(.button-negativo):hover{box-shadow:inset 0 0 0 2px var(--linea),0 4px 0 var(--linea)}
-[data-color="azul"] .button:not(.button-negativo),.contact-form .button:not(.button-negativo){--linea:var(--white)}
-
 /* Etiquetas: contorno y sombra de una sola pieza. Antes eran dos sombras que solo se tocaban por el borde y se colaba un hilo blanco.
    Capas, de atrás a delante: sombra (::after), contorno (fondo de la etiqueta) y relleno (::before). Colores: --linea y --relleno; grosor de la sombra: --alto */
 .eyebrow-pill{--linea:var(--blue);--relleno:var(--white);--alto:4px;position:relative;isolation:isolate;background:var(--linea)!important;box-shadow:none!important}
@@ -1175,10 +1169,6 @@ footer.pie-interno.pie-interno{display:grid;grid-template-columns:1.6fr 1fr 1.2f
 .button::after{inset:0;z-index:-2;background:var(--linea);transform:translateY(var(--alto));transition:transform .2s}
 .button:hover{--alto:4px}
 
-/* Botones amarillos sin relleno: solo contorno, sombra y texto. El interior es transparente de verdad.
-   ::before dibuja el contorno; ::after solo la sombra, y nace a mitad del contorno para que no se cuele un hilo del fondo.
-   Sobre fondo azul todo es amarillo; sobre fondo claro, marino. */
-.button:not(.button-negativo),[data-color="azul"] .button{background:transparent!important;color:var(--linea)}
-.button:not(.button-negativo)::before,[data-color="azul"] .button::before{inset:0;background:transparent;border:2px solid var(--linea)}
-.button:not(.button-negativo)::after,[data-color="azul"] .button::after{inset:1px;background:transparent;transform:none;box-shadow:0 var(--alto) 0 1px var(--linea);transition:box-shadow .2s}
-[data-color="azul"] .button:not(.button-negativo),.contact-form .button:not(.button-negativo){--linea:var(--yellow)}
+/* Botones amarillos: amarillo completo y texto marino, sin contorno ni sombra de otro color */
+.button:not(.button-negativo){background:var(--yellow)!important}
+.button:not(.button-negativo)::before,.button:not(.button-negativo)::after{content:none}
