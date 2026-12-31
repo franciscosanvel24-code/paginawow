@@ -1,3 +1,24 @@
+/* Google Analytics (GA4). Solo mide en gotowow.mx: la vista previa y las pruebas locales no cuentan.
+   Nunca se mandan a Google los datos que la gente escribe en el formulario. */
+const GA_ID = 'G-9SEPSEQYRX';
+const medicionActiva = /^(www\.)?gotowow\.mx$/.test(location.hostname);
+window.dataLayer = window.dataLayer || [];
+function gtag() { window.dataLayer.push(arguments); }
+if (medicionActiva) {
+  const etiqueta = document.createElement('script');
+  etiqueta.async = true;
+  etiqueta.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+  document.head.append(etiqueta);
+  gtag('js', new Date());
+  gtag('config', GA_ID);
+}
+const medir = (evento, datos = {}) => { if (medicionActiva) gtag('event', evento, datos); };
+/* Clics que llevan al formulario de contacto, desde cualquier página */
+document.addEventListener('click', (e) => {
+  const enlace = e.target.closest?.('a[href$="#contacto"]');
+  if (enlace) medir('clic_contacto', { ubicacion: enlace.closest('header') ? 'menu' : enlace.closest('footer') ? 'pie' : enlace.closest('.article-content') ? 'articulo' : 'boton' });
+});
+
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* Entrada de elementos al hacer scroll */
@@ -68,6 +89,7 @@ form?.addEventListener('submit', async (event) => {
     const res = await fetch(BUZON_URL, { method: 'POST', body: data });
     const out = await res.json().catch(() => ({ ok: res.ok }));
     if (!out.ok) throw new Error(out.error || 'Error');
+    medir('generate_lead', { metodo: 'formulario_web' });
     form.reset();
     note.classList.add('is-ok');
     note.textContent = '¡Listo! Recibimos tu mensaje. Te contactaremos muy pronto. GO TO WOW.';
