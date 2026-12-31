@@ -1039,7 +1039,7 @@ footer.pie.pie{--pie-lado:clamp(22px,3.4vw,64px);display:flex;flex-direction:col
 .pie-datos dd{display:grid;gap:8px;justify-items:start}
 .pie-wow{display:block;width:100%;height:auto}
 @media(min-width:901px){
-  footer.pie.pie{--pie-lado:max(clamp(22px,3.4vw,64px),calc((100vw - (100svh - 372px)*3.01)/2))}
+  footer.pie.pie{--pie-lado:max(clamp(22px,3.4vw,64px),calc((100vw - (100svh - 372px)*3.99)/2))}
   footer.pie[data-escena]{min-height:calc(100svh - 84px)}
 }
 @media(max-width:900px){
